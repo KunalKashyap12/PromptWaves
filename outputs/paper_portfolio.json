@@ -1,0 +1,42 @@
+{
+  "positions": [
+    {
+      "company": "Company A17",
+      "weight_pct": 16.4,
+      "sector": "Industrials",
+      "decision": "accepted",
+      "reasons": [
+        "Accepted: positive thesis; volatility and risk limits applied"
+      ]
+    },
+    {
+      "company": "Company B04",
+      "weight_pct": 0.0,
+      "sector": "Materials",
+      "decision": "rejected",
+      "reasons": [
+        "Forecast is neutral or below the sizing threshold"
+      ]
+    },
+    {
+      "company": "Company C22",
+      "weight_pct": 15.6,
+      "sector": "Technology",
+      "decision": "accepted",
+      "reasons": [
+        "Accepted: positive thesis; volatility and risk limits applied"
+      ]
+    }
+  ],
+  "sector_exposure_pct": {
+    "Industrials": 16.4,
+    "Technology": 15.6
+  },
+  "cash_pct": 68.0,
+  "max_drawdown_pct": 15.0,
+  "stress_tests_pct": {
+    "market_minus_10pct": -3.2,
+    "sector_shock_minus_15pct": -4.8,
+    "gap_down_minus_8pct": -2.56
+  }
+}

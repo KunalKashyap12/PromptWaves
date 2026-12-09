@@ -1,0 +1,2 @@
+Output JSON only. Cite every material claim with doc_id, char_start, char_end, and exact quote.
+If evidence is thin, keep the result near the base probability and state insufficient evidence.

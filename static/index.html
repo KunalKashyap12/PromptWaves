@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signal in the Noise</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <aside>
+    <div class="brand"><span>SN</span><strong>Signal</strong></div>
+    <nav>
+      <button class="active" data-target="overview">Overview</button>
+      <button data-target="research">Research</button>
+      <button data-target="risk-card">Portfolio</button>
+      <button data-target="live-feed">Live Feed</button>
+    </nav>
+  </aside>
+  <main>
+    <header id="overview">
+      <div><p class="eyebrow">AUTONOMOUS RESEARCH DESK</p><h1>Desk Overview</h1></div>
+      <div class="status"><i></i> Synthetic demo <span id="clock"></span>
+        <button id="language-toggle" type="button" class="language-toggle">हिन्दी</button>
+      </div>
+    </header>
+    <section class="metrics">
+      <article><span>Verified evidence</span><strong id="verified">—</strong><small>Machine cited</small></article>
+      <article><span>Companies</span><strong id="companies">—</strong><small>Anonymous codes</small></article>
+      <article><span>Horizon</span><strong id="horizon">—</strong><small>Weeks ahead</small></article>
+    </section>
+    <section class="grid">
+      <article class="card forecast-card">
+        <div class="card-head"><div><p>FORECASTS</p><h2>Company view</h2></div><span class="badge">4W</span></div>
+        <div id="forecasts"></div>
+      </article>
+      <article class="card portfolio-card">
+        <div class="card-head"><div><p>PAPER PORTFOLIO</p><h2>Risk engine</h2></div></div>
+        <div id="portfolio"></div>
+      </article>
+    </section>
+    <section class="card" id="research">
+      <div class="card-head">
+        <div><p>COMPANY RESEARCH</p><h2 id="research-title">Company A17</h2></div>
+        <select id="company-select" aria-label="Choose synthetic company"></select>
+      </div>
+      <div id="research-content"></div>
+    </section>
+    <section class="card live-card" id="live-feed">
+      <div class="card-head"><div><p>LIVE FEED</p><h2>Add synthetic item</h2></div></div>
+      <form id="feed-form">
+        <input name="company" value="Company A17" aria-label="Company" />
+        <input name="title" value="Synthetic demand update" aria-label="Title" />
+        <input name="text" value="A synthetic source confirmed demand improved." aria-label="Text" />
+        <select name="source_tier"><option value="1">Tier 1</option><option value="2">Tier 2</option><option value="3">Tier 3</option></select>
+        <button type="submit">Analyze live</button>
+      </form>
+      <div class="shock-presets">
+        <button type="button" data-preset="real">Real shock</button>
+        <button type="button" data-preset="fake">Fake shock</button>
+        <button type="button" data-preset="poisoned">Poisoned document</button>
+      </div>
+      <pre id="diff">Add an item to see before/after analysis.</pre>
+    </section>
+    <section class="card" id="excluded-card">
+      <div class="card-head"><div><p>MANIPULATION INBOX</p><h2>Excluded &amp; why</h2></div></div>
+      <div id="excluded"><small>Nothing excluded.</small></div>
+    </section>
+    <section class="card" id="debate-card">
+      <div class="card-head"><div><p>THREE-PERSPECTIVE DEBATE</p><h2>Judge verdict</h2></div></div>
+      <div id="debate"><small>Loading evidence debate.</small></div>
+    </section>
+    <section class="card" id="risk-card">
+      <div class="card-head"><div><p>RISK ENGINE</p><h2>Exposure &amp; stress tests</h2></div></div>
+      <div id="risk"><small>Loading risk limits.</small></div>
+    </section>
+    <section class="card" id="explain-card">
+      <div class="card-head"><div><p>BEGINNER MODE</p><h2>What this means</h2></div></div>
+      <div id="explanation"><small>Loading plain-language explanation.</small></div>
+      <button type="button" id="read-aloud" class="read-aloud">Read aloud</button>
+    </section>
+    <section class="card" id="scoreboard-card">
+      <div class="card-head"><div><p>SCOREBOARD</p><h2>Engineering &amp; outcome checks</h2></div></div>
+      <div id="scoreboard"><small>Loading evaluation.</small></div>
+    </section>
+  </main>
+  <aside id="evidence-drawer" class="evidence-drawer" aria-label="Evidence passage drawer">
+    <button id="close-drawer" type="button">Close</button>
+    <div id="evidence-content"></div>
+  </aside>
+  <footer>Educational, paper trading only. Not investment advice.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>

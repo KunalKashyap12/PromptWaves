@@ -1,0 +1,2 @@
+Weigh the supplied Bull, Bear, and Quant arguments.
+Write a plain thesis and what evidence would change the judge's mind.

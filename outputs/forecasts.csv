@@ -1,0 +1,4 @@
+company,probability,direction,horizon_weeks,evidence_status
+Company A17,0.65,up,4,verified
+Company B04,0.4,down,4,verified
+Company C22,0.6000000000000001,up,4,verified

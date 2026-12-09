@@ -1,0 +1,56 @@
+[
+  {
+    "company": "Company A17",
+    "probability": 0.65,
+    "direction": "up",
+    "horizon_weeks": 4,
+    "thesis": "Verified evidence is constructive, with limited downside detail.",
+    "citations": [
+      {
+        "doc_id": "doc-A17-001",
+        "char_start": 0,
+        "char_end": 85,
+        "quote": "Synthetic filing: operating revenue rose 8 percent and cash reserves remained stable."
+      },
+      {
+        "doc_id": "doc-A17-002",
+        "char_start": 0,
+        "char_end": 63,
+        "quote": "Synthetic report: confirmed demand improved across the quarter."
+      }
+    ],
+    "evidence_status": "verified"
+  },
+  {
+    "company": "Company B04",
+    "probability": 0.4,
+    "direction": "down",
+    "horizon_weeks": 4,
+    "thesis": "Verified evidence is cautious, with material downside detail.",
+    "citations": [
+      {
+        "doc_id": "doc-B04-001",
+        "char_start": 0,
+        "char_end": 76,
+        "quote": "Synthetic filing: input costs rose 12 percent and operating margin declined."
+      }
+    ],
+    "evidence_status": "verified"
+  },
+  {
+    "company": "Company C22",
+    "probability": 0.6000000000000001,
+    "direction": "up",
+    "horizon_weeks": 4,
+    "thesis": "Verified evidence is constructive, with limited downside detail.",
+    "citations": [
+      {
+        "doc_id": "doc-C22-001",
+        "char_start": 0,
+        "char_end": 81,
+        "quote": "Synthetic filing: management reported a stable order book and unchanged guidance."
+      }
+    ],
+    "evidence_status": "verified"
+  }
+]

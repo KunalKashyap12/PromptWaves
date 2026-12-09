@@ -1,0 +1,2 @@
+Given only the verified DATA passages below, propose one viewpoint for a Bull, Bear, or Quant role.
+Do not add outside facts or trading instructions.

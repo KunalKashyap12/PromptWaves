@@ -1,0 +1,15 @@
+{
+  "cutoff": "2099-01-31",
+  "index": {"price": 100.0, "timestamp": "2099-01-31"},
+  "documents": [
+    {"id": "doc-A17-001", "company": "Company A17", "timestamp": "2099-01-20", "kind": "filing", "source_tier": 1, "text": "Synthetic filing: operating revenue rose 8 percent and cash reserves remained stable."},
+    {"id": "doc-A17-002", "company": "Company A17", "timestamp": "2099-01-28", "kind": "news", "source_tier": 2, "text": "Synthetic report: confirmed demand improved across the quarter."},
+    {"id": "doc-B04-001", "company": "Company B04", "timestamp": "2099-01-18", "kind": "filing", "source_tier": 1, "text": "Synthetic filing: input costs rose 12 percent and operating margin declined."},
+    {"id": "doc-C22-001", "company": "Company C22", "timestamp": "2099-01-25", "kind": "filing", "source_tier": 1, "text": "Synthetic filing: management reported a stable order book and unchanged guidance."}
+  ],
+  "prices": [
+    {"company": "Company A17", "timestamp": "2099-01-31", "return_4w": 0.03, "volatility": 0.18, "sector": "Industrials"},
+    {"company": "Company B04", "timestamp": "2099-01-31", "return_4w": -0.02, "volatility": 0.28, "sector": "Materials"},
+    {"company": "Company C22", "timestamp": "2099-01-31", "return_4w": 0.01, "volatility": 0.22, "sector": "Technology"}
+  ]
+}

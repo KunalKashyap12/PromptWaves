@@ -1,0 +1,4 @@
+company,weight_pct,sector,decision
+Company A17,16.4,Industrials,accepted
+Company B04,0.0,Materials,rejected
+Company C22,15.6,Technology,accepted
