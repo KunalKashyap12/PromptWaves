@@ -18,6 +18,9 @@ class FixtureStore:
                 if price["timestamp"][:10] <= cutoff
             ]
 
+    def cutoff(self) -> str:
+        return str(self.data.get("cutoff", "2099-01-31"))
+
     def documents(self) -> list[dict]:
         return list(self.data["documents"])
 

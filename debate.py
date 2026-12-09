@@ -1,20 +1,7 @@
 from typing import Literal
 
-from models import Citation, DebateArgument, JudgeVerdict
-
-
-def _citation(doc: dict) -> Citation:
-    text = doc["text"]
-    start = text.find("Synthetic")
-    if start < 0:
-        start = 0
-    quote = text[start:]
-    return Citation(
-        doc_id=doc["id"],
-        char_start=start,
-        char_end=start + len(quote),
-        quote=quote,
-    )
+from citation import make_citation
+from models import DebateArgument, JudgeVerdict
 
 
 def debate_company(company: str, store) -> JudgeVerdict:
@@ -27,22 +14,20 @@ def debate_company(company: str, store) -> JudgeVerdict:
         if price["company"] == company
     )
 
-    citations = [_citation(doc) for doc in docs]
+    citations = [make_citation(doc) for doc in docs]
+    positive_words = ("improved", "stable", "outperformed", "gain", "growth", "takeover")
+    negative_words = ("declined", "risks", "cost", "lagged", "loss", "pressure")
     positive = [
         doc["text"]
         for doc in docs
         if (
-            "improved" in doc["text"].lower()
-            or "stable" in doc["text"].lower()
-            or (
-                "rose" in doc["text"].lower()
-                and "cost" not in doc["text"].lower()
-            )
+            any(word in doc["text"].lower() for word in positive_words)
+            or ("rose" in doc["text"].lower() and "cost" not in doc["text"].lower())
         )
     ]
     negative = [
         doc["text"] for doc in docs
-        if any(word in doc["text"].lower() for word in ("declined", "risks", "cost"))
+        if any(word in doc["text"].lower() for word in negative_words)
     ]
 
     bull = DebateArgument(
@@ -60,7 +45,7 @@ def debate_company(company: str, store) -> JudgeVerdict:
             else "No verified passage identifies a direct downside signal."
         ),
         citations=(
-            [_citation(doc) for doc in docs if doc["text"] in negative]
+            [make_citation(doc) for doc in docs if doc["text"] in negative]
             if negative
             else citations[:1]
         ),

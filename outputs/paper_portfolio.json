@@ -1,42 +1,117 @@
 {
   "positions": [
     {
-      "company": "Company A17",
-      "weight_pct": 16.4,
-      "sector": "Industrials",
-      "decision": "accepted",
-      "reasons": [
-        "Accepted: positive thesis; volatility and risk limits applied"
-      ]
-    },
-    {
-      "company": "Company B04",
+      "company": "BHARTIARTL.NS",
+      "short_name": "BHARTI AIRTEL LIMITED",
       "weight_pct": 0.0,
-      "sector": "Materials",
+      "sector": "Communication Services",
       "decision": "rejected",
       "reasons": [
-        "Forecast is neutral or below the sizing threshold"
+        "Forecast is neutral or below the 52% sizing threshold"
       ]
     },
     {
-      "company": "Company C22",
-      "weight_pct": 15.6,
+      "company": "HDFCBANK.NS",
+      "short_name": "HDFC BANK LTD",
+      "weight_pct": 15.1,
+      "sector": "Financial Services",
+      "decision": "accepted",
+      "reasons": [
+        "Accepted: positive thesis; volatility & risk limits applied"
+      ]
+    },
+    {
+      "company": "ICICIBANK.NS",
+      "short_name": "ICICI BANK LTD.",
+      "weight_pct": 0.0,
+      "sector": "Financial Services",
+      "decision": "rejected",
+      "reasons": [
+        "Forecast is neutral or below the 52% sizing threshold"
+      ]
+    },
+    {
+      "company": "INFY.NS",
+      "short_name": "INFOSYS LIMITED",
+      "weight_pct": 13.73,
       "sector": "Technology",
       "decision": "accepted",
       "reasons": [
-        "Accepted: positive thesis; volatility and risk limits applied"
+        "Accepted: positive thesis; volatility & risk limits applied"
+      ]
+    },
+    {
+      "company": "ITC.NS",
+      "short_name": "ITC LTD",
+      "weight_pct": 15.54,
+      "sector": "Consumer Defensive",
+      "decision": "accepted",
+      "reasons": [
+        "Accepted: positive thesis; volatility & risk limits applied"
+      ]
+    },
+    {
+      "company": "LT.NS",
+      "short_name": "LARSEN & TOUBRO LTD.",
+      "weight_pct": 0.0,
+      "sector": "Industrials",
+      "decision": "rejected",
+      "reasons": [
+        "Forecast is neutral or below the 52% sizing threshold"
+      ]
+    },
+    {
+      "company": "RELIANCE.NS",
+      "short_name": "RELIANCE INDUSTRIES LTD",
+      "weight_pct": 0.0,
+      "sector": "Energy",
+      "decision": "rejected",
+      "reasons": [
+        "Forecast is neutral or below the 52% sizing threshold"
+      ]
+    },
+    {
+      "company": "SBIN.NS",
+      "short_name": "STATE BANK OF INDIA",
+      "weight_pct": 14.88,
+      "sector": "Financial Services",
+      "decision": "accepted",
+      "reasons": [
+        "Accepted: positive thesis; volatility & risk limits applied"
+      ]
+    },
+    {
+      "company": "SUNPHARMA.NS",
+      "short_name": "SUN PHARMACEUTICAL IND L",
+      "weight_pct": 0.0,
+      "sector": "Healthcare",
+      "decision": "rejected",
+      "reasons": [
+        "Forecast is neutral or below the 52% sizing threshold"
+      ]
+    },
+    {
+      "company": "TCS.NS",
+      "short_name": "TATA CONSULTANCY SERV LT",
+      "weight_pct": 12.98,
+      "sector": "Technology",
+      "decision": "accepted",
+      "reasons": [
+        "Accepted: positive thesis; volatility & risk limits applied"
       ]
     }
   ],
   "sector_exposure_pct": {
-    "Industrials": 16.4,
-    "Technology": 15.6
+    "Financial Services": 29.98,
+    "Technology": 26.71,
+    "Consumer Defensive": 15.54
   },
-  "cash_pct": 68.0,
+  "cash_pct": 27.77,
+  "invested_pct": 72.23,
   "max_drawdown_pct": 15.0,
   "stress_tests_pct": {
-    "market_minus_10pct": -3.2,
-    "sector_shock_minus_15pct": -4.8,
-    "gap_down_minus_8pct": -2.56
+    "market_minus_10pct": -7.22,
+    "sector_shock_minus_15pct": -4.5,
+    "single_stock_gap_down_minus_8pct": -1.24
   }
 }

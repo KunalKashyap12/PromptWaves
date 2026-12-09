@@ -1,4 +1,11 @@
 company,weight_pct,sector,decision
-Company A17,16.4,Industrials,accepted
-Company B04,0.0,Materials,rejected
-Company C22,15.6,Technology,accepted
+BHARTIARTL.NS,0.0,Communication Services,rejected
+HDFCBANK.NS,15.1,Financial Services,accepted
+ICICIBANK.NS,0.0,Financial Services,rejected
+INFY.NS,13.73,Technology,accepted
+ITC.NS,15.54,Consumer Defensive,accepted
+LT.NS,0.0,Industrials,rejected
+RELIANCE.NS,0.0,Energy,rejected
+SBIN.NS,14.88,Financial Services,accepted
+SUNPHARMA.NS,0.0,Healthcare,rejected
+TCS.NS,12.98,Technology,accepted

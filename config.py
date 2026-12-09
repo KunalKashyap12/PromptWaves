@@ -3,11 +3,11 @@ from dataclasses import dataclass
 
 @dataclass(frozen=True)
 class Config:
-    cutoff: str = "2099-01-31"
+    data_path: str = "data/live_nse.json"
+    cutoff: str = "2026-12-09"
     horizon_weeks: int = 4
     base_probability: float = 0.50
     max_position_pct: float = 0.20
-    max_sector_pct: float = 0.40
     cash_buffer_pct: float = 0.20
     max_drawdown_pct: float = 0.15
     model: str = "Google Gemini - deterministic fallback enabled"

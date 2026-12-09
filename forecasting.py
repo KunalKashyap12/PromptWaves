@@ -1,9 +1,9 @@
 from typing import Literal
 
-from citation import CitationVerifier
+from citation import CitationVerifier, make_citation
 from config import CONFIG
 from debate import debate_company
-from models import Citation, Forecast
+from models import Forecast
 
 
 def build_forecasts(store) -> list[Forecast]:
@@ -13,34 +13,29 @@ def build_forecasts(store) -> list[Forecast]:
         docs = [doc for doc in store.documents() if doc["company"] == company]
         citations = []
         for doc in docs:
-            start = doc["text"].find("Synthetic")
-            quote = doc["text"][start:]
-            citation = Citation(
-                doc_id=doc["id"],
-                char_start=start,
-                char_end=start + len(quote),
-                quote=quote,
-            )
-            if CitationVerifier().verify(quote, doc["text"], citation):
+            citation = make_citation(doc)
+            if CitationVerifier().verify(citation.quote, doc["text"], citation):
                 citations.append(citation)
 
         positive = sum(
             1
             for doc in docs
             if (
-                "improved" in doc["text"].lower()
-                or "stable" in doc["text"].lower()
+                any(
+                    word in doc["text"].lower()
+                    for word in ("improved", "stable", "outperformed", "gain", "growth")
+                )
                 or ("rose" in doc["text"].lower() and "cost" not in doc["text"].lower())
             )
         )
         negative = sum(
             1 for doc in docs
-            if any(word in doc["text"].lower() for word in ("declined", "cost"))
+            if any(word in doc["text"].lower() for word in ("declined", "cost", "lagged", "loss"))
         )
-        return_signal = price["return_4w"]
+        return_signal = price.get("excess_return_4w", price["return_4w"])
         probability = CONFIG.base_probability + 0.05 * (positive - negative)
         probability += 0.05 if return_signal > 0 else -0.05 if return_signal < 0 else 0
-        probability = max(0.35, min(0.65, probability))
+        probability = round(max(0.35, min(0.65, probability)), 4)
         direction: Literal["up", "down", "neutral"] = (
             "up"
             if positive > negative

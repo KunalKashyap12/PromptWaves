@@ -19,13 +19,14 @@
   <main>
     <header id="overview">
       <div><p class="eyebrow">AUTONOMOUS RESEARCH DESK</p><h1>Desk Overview</h1></div>
-      <div class="status"><i></i> Synthetic demo <span id="clock"></span>
+      <div class="status"><i></i> <span id="market-mode">Live NSE (yfinance)</span> <span id="clock"></span>
+        <button id="refresh-market" type="button" class="language-toggle">Refresh NSE</button>
         <button id="language-toggle" type="button" class="language-toggle">हिन्दी</button>
       </div>
     </header>
     <section class="metrics">
       <article><span>Verified evidence</span><strong id="verified">—</strong><small>Machine cited</small></article>
-      <article><span>Companies</span><strong id="companies">—</strong><small>Anonymous codes</small></article>
+      <article><span>Companies</span><strong id="companies">—</strong><small>NSE tickers (.NS)</small></article>
       <article><span>Horizon</span><strong id="horizon">—</strong><small>Weeks ahead</small></article>
     </section>
     <section class="grid">
@@ -40,7 +41,7 @@
     </section>
     <section class="card" id="research">
       <div class="card-head">
-        <div><p>COMPANY RESEARCH</p><h2 id="research-title">Company A17</h2></div>
+        <div><p>COMPANY RESEARCH</p><h2 id="research-title">RELIANCE.NS</h2></div>
         <select id="company-select" aria-label="Choose synthetic company"></select>
       </div>
       <div id="research-content"></div>
@@ -48,9 +49,9 @@
     <section class="card live-card" id="live-feed">
       <div class="card-head"><div><p>LIVE FEED</p><h2>Add synthetic item</h2></div></div>
       <form id="feed-form">
-        <input name="company" value="Company A17" aria-label="Company" />
-        <input name="title" value="Synthetic demand update" aria-label="Title" />
-        <input name="text" value="A synthetic source confirmed demand improved." aria-label="Text" />
+        <input name="company" value="RELIANCE.NS" aria-label="Company" />
+        <input name="title" value="NSE demand update" aria-label="Title" />
+        <input name="text" value="Confirmed filing reported demand improved and revenue rose." aria-label="Text" />
         <select name="source_tier"><option value="1">Tier 1</option><option value="2">Tier 2</option><option value="3">Tier 3</option></select>
         <button type="submit">Analyze live</button>
       </form>

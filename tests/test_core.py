@@ -1,7 +1,7 @@
 from fastapi.testclient import TestClient
 
 from app import app
-from citation import CitationVerifier
+from citation import CitationVerifier, make_citation
 from data_gate import DataGate
 from data_store import FixtureStore
 from debate import debate_company
@@ -9,6 +9,7 @@ from evaluation import brier_score, max_drawdown, sharpe_ratio
 from forecasting import build_forecasts
 from guardrails import apply_guardrails
 from ingestion import normalize_feed_item
+from live_market import _compute_4w_return, _compute_annualized_vol
 from llm_client import LLMClient
 from models import Citation
 from retrieval import PassageRetriever
@@ -77,7 +78,7 @@ def test_three_perspective_debate_has_citations():
 
 
 def test_debate_endpoint():
-    response = client.get("/api/debate/Company%20A17")
+    response = client.get("/api/debate/RELIANCE.NS")
     assert response.status_code == 200
     assert response.json()["confidence_label"] in {"thin", "moderate"}
 
@@ -139,18 +140,18 @@ def test_citation_verifier_rejects_mismatched_span():
 def test_live_feed_and_analysis():
     item = {
         "id": "test-live",
-        "company": "Company A17",
+        "company": "RELIANCE.NS",
         "kind": "news",
-        "title": "Synthetic test",
-        "text": "Synthetic confirmed demand improved.",
-        "source": "Synthetic",
-        "timestamp": "2099-01-31",
+        "title": "Live NSE test",
+        "text": "Confirmed demand improved across segments.",
+        "source": "NSE feed",
+        "timestamp": "2026-12-09",
         "source_tier": 2,
     }
     assert client.post("/feed/items", json=item).status_code == 200
     response = client.post("/analyze", json=item)
     assert response.status_code == 200
-    assert response.json()["affected_companies"] == ["Company A17"]
+    assert response.json()["affected_companies"] == ["RELIANCE.NS"]
 
 
 def test_feed_ingestion_normalizes_pydantic_boundary():
@@ -194,7 +195,7 @@ def test_llm_client_structured_fallback_is_pydantic_valid():
 
 
 def test_evidence_endpoint_returns_verified_spans():
-    response = client.get("/api/evidence/Company%20A17")
+    response = client.get("/api/evidence/RELIANCE.NS")
     assert response.status_code == 200
     passages = response.json()
     assert passages
@@ -239,14 +240,22 @@ def test_three_shock_api_scenarios():
     for index, (text, tier, expected) in enumerate(scenarios):
         item = {
             "id": f"shock-e2e-{index}",
-            "company": "Company A17",
+            "company": "RELIANCE.NS",
             "kind": "news",
             "title": "Shock test",
             "text": text,
-            "source": "Synthetic",
-            "timestamp": "2099-01-31",
+            "source": "NSE feed",
+            "timestamp": "2026-12-09",
             "source_tier": tier,
         }
         response = client.post("/analyze", json=item)
         assert response.status_code == 200
         assert response.json()["status"] == expected
+
+
+def test_live_market_math_and_make_citation():
+    assert _compute_4w_return([100.0] * 20 + [110.0]) == 0.1
+    assert _compute_annualized_vol([100.0] * 21) == 0.0
+    doc = {"id": "doc-1", "text": "NSE market snapshot for RELIANCE.NS"}
+    cit = make_citation(doc)
+    assert CitationVerifier().verify(cit.quote, doc["text"], cit)

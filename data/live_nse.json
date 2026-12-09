@@ -1,0 +1,449 @@
+{
+  "mode": "live-nse-yfinance",
+  "source": "yfinance (NSE .NS + ^NSEI NIFTY 50)",
+  "cutoff": "2026-12-09",
+  "index": {
+    "symbol": "^NSEI",
+    "name": "NIFTY 50",
+    "price": 25963.35,
+    "return_4w": 0.0367,
+    "timestamp": "2026-12-09"
+  },
+  "documents": [
+    {
+      "id": "nse-RELIANCE-001",
+      "company": "RELIANCE.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for RELIANCE INDUSTRIES LTD (RELIANCE.NS) as of 2026-12-09: last close INR 1324.90, 4-week return +0.04% (lagged NIFTY 50 by -3.63%), annualized 20-day volatility 15.9%. Trailing P/E is 22.03. 52-week range is INR 1152.20 to 1611.80."
+    },
+    {
+      "id": "news-RELIANCE-1",
+      "company": "RELIANCE.NS",
+      "timestamp": "2026-12-04",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Investment Monitor",
+      "text": "Market news (Investment Monitor, 2026-12-04): Accenture and India\u2019s Jio to set up $480m enterprise autonomy venture. Each partner has committed an initial capital contribution of $240m."
+    },
+    {
+      "id": "news-RELIANCE-2",
+      "company": "RELIANCE.NS",
+      "timestamp": "2026-12-02",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "TechCrunch",
+      "text": "Market news (TechCrunch, 2026-12-02): Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture. The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+    },
+    {
+      "id": "news-RELIANCE-3",
+      "company": "RELIANCE.NS",
+      "timestamp": "2026-11-19",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Simply Wall St.",
+      "text": "Market news (Simply Wall St., 2026-11-19): Reliance Industries (NSEI:RELIANCE) Stock Sees Modest Fair Value Cut As Growth Assumptions Ease. The fair value estimate for Reliance Industries has been adjusted to \u20b91,610 from \u20b91,674.60, signalling a more measured view of the stock\u2019s upside potential. This shift aligns with recent analyst commentary that considers growth quality, balance sheet risk and valuation reset themes observed in global peers. As you read on, you will see how this updated pricing narrative is evolving and what it could mean for tracking Reliance Industries over the coming quarters. Stay updated as the Fair Value..."
+    },
+    {
+      "id": "nse-TCS-001",
+      "company": "TCS.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for TATA CONSULTANCY SERV LT (TCS.NS) as of 2026-12-09: last close INR 2693.00, 4-week return +8.79% (outperformed NIFTY 50 by +5.12%), annualized 20-day volatility 35.1%. Trailing P/E is 18.86. 52-week range is INR 1976.80 to 3350.00."
+    },
+    {
+      "id": "news-TCS-1",
+      "company": "TCS.NS",
+      "timestamp": "2026-11-24",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Simply Wall St.",
+      "text": "Market news (Simply Wall St., 2026-11-24): Can Best Buy (BBY) Stay Reasonable On Future Cash Flow?. Best Buy has climbed strongly over the past few years. With the stock recently at US$97, the live question for investors is whether that price still lines up with the cash the business can generate over time. A run like this naturally turns the spotlight onto what its cash flows are really worth today. The share price has delivered a 61.8% gain over 3 years, which puts a lot of weight on whether the underlying cash generation can carry that kind of move. The sale of Best Buy's Indian..."
+    },
+    {
+      "id": "news-TCS-2",
+      "company": "TCS.NS",
+      "timestamp": "2026-11-23",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "IntelliNews",
+      "text": "Market news (IntelliNews, 2026-11-23): CORPWATCH: India's IT giants turn captive tech centres into billion-dollar deals. IntelliNews summary: \u2022 TCS closed its takeover of Best Buy's Indian capability centre on October 15. \u2022 Wipro paid $375mn for Olam's Mindsprint, and HCLTech is absorbing nearly 2,000 Guardian India staff."
+    },
+    {
+      "id": "news-TCS-3",
+      "company": "TCS.NS",
+      "timestamp": "2026-10-20",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Offshore Technology",
+      "text": "Market news (Offshore Technology, 2026-10-20): From pilot to fleet: Automa 2026 on scaling digital offshore. Automa 2026 in Amsterdam brought operators, EPC companies and technology providers together to discuss autonomy, remote sensing and AI. The cases suggest that data, organisation and accountability, rather than technology, decide what scales."
+    },
+    {
+      "id": "nse-HDFCBANK-001",
+      "company": "HDFCBANK.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for HDFC BANK LTD (HDFCBANK.NS) as of 2026-12-09: last close INR 866.50, 4-week return +8.56% (outperformed NIFTY 50 by +4.89%), annualized 20-day volatility 24.5%. Trailing P/E is 18.90. 52-week range is INR 669.20 to 1006.40."
+    },
+    {
+      "id": "news-HDFCBANK-1",
+      "company": "HDFCBANK.NS",
+      "timestamp": "2026-12-07",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Insider Monkey",
+      "text": "Market news (Insider Monkey, 2026-12-07): HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India\u2019s Banking Giant Regain Investor Confidence?. Sustainable Growth Advisers (SGA), an investment management company, released its third-quarter 2026 investor letter for its \u201cInternational Growth Strategy.\u201d A copy of the letter can be downloaded here. The strategy returned 1.3% gross and 1.1% net in the third quarter of 2026, outperforming the MSCI ACWI ex USA\u2019s 0.5% gain and the MSCI ACWI ex USA [\u2026]"
+    },
+    {
+      "id": "news-HDFCBANK-2",
+      "company": "HDFCBANK.NS",
+      "timestamp": "2026-12-06",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "TIKR",
+      "text": "Market news (TIKR, 2026-12-06): 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who\u2019s Right?. Key TakeawaysNine big funds bought HDFC Bank and five sold in the third quarter, according to their 13Fs for the quarter ended Sept. 30, and four of the buyers cut Eli Lilly at the same time."
+    },
+    {
+      "id": "news-HDFCBANK-3",
+      "company": "HDFCBANK.NS",
+      "timestamp": "2026-12-04",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Simply Wall St.",
+      "text": "Market news (Simply Wall St., 2026-12-04): 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates. Inflation in India is no longer just a headline; it is now baked into everyday prices, and the RBI\u2019s latest projections suggest that this elevated backdrop could stick around for longer. A prolonged period of higher rates can quietly reshape which financial stocks build strength and which ones struggle. This article unpacks that shift and walks through three banking and financial stocks exposed to this news so you can judge whether they deserve a closer look. The three stocks in focus below..."
+    },
+    {
+      "id": "nse-INFY-001",
+      "company": "INFY.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for INFOSYS LIMITED (INFY.NS) as of 2026-12-09: last close INR 1252.80, 4-week return +8.55% (outperformed NIFTY 50 by +4.88%), annualized 20-day volatility 31.3%. Trailing P/E is 16.59. 52-week range is INR 980.40 to 1728.00."
+    },
+    {
+      "id": "news-INFY-1",
+      "company": "INFY.NS",
+      "timestamp": "2026-12-08",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "MT Newswires",
+      "text": "Market news (MT Newswires, 2026-12-08): Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading. Asian equities traded in the US as American depositary receipts were edging lower Tuesday morning, d"
+    },
+    {
+      "id": "news-INFY-2",
+      "company": "INFY.NS",
+      "timestamp": "2026-12-08",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "InvestorsHub",
+      "text": "Market news (InvestorsHub, 2026-12-08): Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement. Infosys (NYSE:INFY) and TITAN Group (EU:TITC) announced a long-term collaboration on December 8, 2026, to support the digital transformation of TITAN\u2019s global building materials operations. The agreement will involve the deployment of artificial intelligence technologies across multiple business functions, alongside the establishment of a global digital capability hub."
+    },
+    {
+      "id": "news-INFY-3",
+      "company": "INFY.NS",
+      "timestamp": "2026-12-07",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "MT Newswires",
+      "text": "Market news (MT Newswires, 2026-12-07): Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading. Asian equities traded in the US as American depositary receipts opened the week lower Monday morning"
+    },
+    {
+      "id": "nse-ICICIBANK-001",
+      "company": "ICICIBANK.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for ICICI BANK LTD. (ICICIBANK.NS) as of 2026-12-09: last close INR 1665.30, 4-week return +4.80% (outperformed NIFTY 50 by +1.13%), annualized 20-day volatility 30.7%. Trailing P/E is 20.27. 52-week range is INR 1187.60 to 1685.10."
+    },
+    {
+      "id": "news-ICICIBANK-1",
+      "company": "ICICIBANK.NS",
+      "timestamp": "2026-12-08",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "MT Newswires",
+      "text": "Market news (MT Newswires, 2026-12-08): Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading. Asian equities traded in the US as American depositary receipts were edging lower Tuesday morning, d"
+    },
+    {
+      "id": "news-ICICIBANK-2",
+      "company": "ICICIBANK.NS",
+      "timestamp": "2026-12-08",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Zacks",
+      "text": "Market news (Zacks, 2026-12-08): The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services. ICICI Bank, Parker-Hannifin and Quanta Services are in focus as global markets brace for key central bank rate decisions, AI risks and crucial Chinese data."
+    },
+    {
+      "id": "news-ICICIBANK-3",
+      "company": "ICICIBANK.NS",
+      "timestamp": "2026-12-06",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "TIKR",
+      "text": "Market news (TIKR, 2026-12-06): 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who\u2019s Right?. Key TakeawaysNine big funds bought HDFC Bank and five sold in the third quarter, according to their 13Fs for the quarter ended Sept. 30, and four of the buyers cut Eli Lilly at the same time."
+    },
+    {
+      "id": "nse-SBIN-001",
+      "company": "SBIN.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for STATE BANK OF INDIA (SBIN.NS) as of 2026-12-09: last close INR 1132.50, 4-week return +8.69% (outperformed NIFTY 50 by +5.02%), annualized 20-day volatility 25.6%. Trailing P/E is 11.63. 52-week range is INR 933.90 to 1234.70."
+    },
+    {
+      "id": "news-SBIN-1",
+      "company": "SBIN.NS",
+      "timestamp": "2026-12-04",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Simply Wall St.",
+      "text": "Market news (Simply Wall St., 2026-12-04): 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates. Inflation in India is no longer just a headline; it is now baked into everyday prices, and the RBI\u2019s latest projections suggest that this elevated backdrop could stick around for longer. A prolonged period of higher rates can quietly reshape which financial stocks build strength and which ones struggle. This article unpacks that shift and walks through three banking and financial stocks exposed to this news so you can judge whether they deserve a closer look. The three stocks in focus below..."
+    },
+    {
+      "id": "news-SBIN-2",
+      "company": "SBIN.NS",
+      "timestamp": "2026-12-01",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Oilprice.com",
+      "text": "Market news (Oilprice.com, 2026-12-01): India\u2019s Central Bank Rolls Back Special Dollar Support for Oil Refiners. India\u2019s central bank has reportedly asked state-owned oil refiners to source half of their dollar requirements from the foreign exchange market as the country\u2019s crude imports hit record levels."
+    },
+    {
+      "id": "news-SBIN-3",
+      "company": "SBIN.NS",
+      "timestamp": "2026-11-27",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "The Wall Street Journal",
+      "text": "Market news (The Wall Street Journal, 2026-11-27): European Stock Indexes Rise as Tech Rally Extends. Tech and defense stocks lifted European indexes higher at the end of a volatile week for the AI trade."
+    },
+    {
+      "id": "nse-BHARTIARTL-001",
+      "company": "BHARTIARTL.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for BHARTI AIRTEL LIMITED (BHARTIARTL.NS) as of 2026-12-09: last close INR 2030.90, 4-week return -1.99% (lagged NIFTY 50 by -5.66%), annualized 20-day volatility 23.0%. Trailing P/E is 40.40. 52-week range is INR 1726.30 to 2172.90."
+    },
+    {
+      "id": "news-BHARTIARTL-1",
+      "company": "BHARTIARTL.NS",
+      "timestamp": "2026-12-03",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Barrons.com",
+      "text": "Market news (Barrons.com, 2026-12-03): The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.. Indian stocks are being buoyed a drop in domestic interest rates and a rapidly growing consumer economy."
+    },
+    {
+      "id": "news-BHARTIARTL-2",
+      "company": "BHARTIARTL.NS",
+      "timestamp": "2026-11-11",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "GuruFocus.com",
+      "text": "Market news (GuruFocus.com, 2026-11-11): Bharti Airtel Ltd (BOM:532454) (Q2 2027) Earnings Call Highlights: Strong Cash Flow, Record .... Bharti Airtel Ltd (BOM:532454) posted 4% sequential revenue growth to ~INR60,900 crores with EBITDAaL margin of 51.7%, while flagging heavier CapEx ahead for data centers and cloud."
+    },
+    {
+      "id": "news-BHARTIARTL-3",
+      "company": "BHARTIARTL.NS",
+      "timestamp": "2026-10-28",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Simply Wall St.",
+      "text": "Market news (Simply Wall St., 2026-10-28): Bharti Airtel Stock And 2 Indian Telecom Shares Riding The Jio IPO Shift. Jio Platforms\u2019 blockbuster Mumbai listing, a $3.2b float that jumped 21% on day one and briefly made it India\u2019s second-largest company, has jolted attention back to telecom and digital infrastructure. This is where data demand, global tech backing from Meta and Alphabet\u2019s Google, and fresh capital meet. In this article, you will see three stocks exposed to this same news ripple, and how that could matter for your portfolio decisions. The three stocks below are only a starting sample, since..."
+    },
+    {
+      "id": "nse-ITC-001",
+      "company": "ITC.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for ITC LTD (ITC.NS) as of 2026-12-09: last close INR 300.50, 4-week return +7.78% (outperformed NIFTY 50 by +4.11%), annualized 20-day volatility 22.3%. Trailing P/E is 20.11. 52-week range is INR 252.80 to 409.50."
+    },
+    {
+      "id": "nse-LT-001",
+      "company": "LT.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for LARSEN & TOUBRO LTD. (LT.NS) as of 2026-12-09: last close INR 4137.50, 4-week return -1.14% (lagged NIFTY 50 by -4.81%), annualized 20-day volatility 16.9%. Trailing P/E is 31.80. 52-week range is INR 3288.10 to 4440.00."
+    },
+    {
+      "id": "news-LT-1",
+      "company": "LT.NS",
+      "timestamp": "2026-12-04",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Reuters",
+      "text": "Market news (Reuters, 2026-12-04): India raises policy rate by a surprise 50 bps as inflation risks grow. BENGALURU, Dec 4 (Reuters) - The Indian central bank raised its benchmark repo rate by an unexpectedly large 50 basis points to 6%, as policymakers stepped up efforts to contain inflation after it"
+    },
+    {
+      "id": "news-LT-2",
+      "company": "LT.NS",
+      "timestamp": "2026-11-11",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "World Construction Network",
+      "text": "Market news (World Construction Network, 2026-11-11): L&T secures order for Noida Metro Aqua Line extension project. The order covers two elevated sections and ten stations, linking Botanical Garden and Noida Sector-142 with Boraki."
+    },
+    {
+      "id": "news-LT-3",
+      "company": "LT.NS",
+      "timestamp": "2026-11-01",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "GuruFocus.com",
+      "text": "Market news (GuruFocus.com, 2026-11-01): Larsen & Toubro Ltd (LTOUF) (Q2 2027) Earnings Call Highlights: Record INR1. .... Larsen & Toubro Ltd (LTOUF) posted record order inflows and strong 16% revenue growth in Q2 FY 2027, while group EBITDA margins slipped to 8.7% on mix shift and cost pressures."
+    },
+    {
+      "id": "nse-SUNPHARMA-001",
+      "company": "SUNPHARMA.NS",
+      "timestamp": "2026-12-09",
+      "kind": "filing",
+      "source_tier": 1,
+      "source": "yfinance / NSE",
+      "text": "NSE market snapshot for SUN PHARMACEUTICAL IND L (SUNPHARMA.NS) as of 2026-12-09: last close INR 1937.10, 4-week return +1.71% (lagged NIFTY 50 by -1.96%), annualized 20-day volatility 23.3%. Trailing P/E is 42.28. 52-week range is INR 1583.70 to 2046.90."
+    },
+    {
+      "id": "news-SUNPHARMA-1",
+      "company": "SUNPHARMA.NS",
+      "timestamp": "2026-10-19",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Stocktwits",
+      "text": "Market news (Stocktwits, 2026-10-19): FDA Decision Watch: What Investors Need To Know About Four Upcoming Drug Rulings. Investors are set to turn their focus on FDA decisions on experimental treatments for hepatitis B, RRP, sickle cell disease and psoriatic arthritis."
+    },
+    {
+      "id": "news-SUNPHARMA-2",
+      "company": "SUNPHARMA.NS",
+      "timestamp": "2026-09-02",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "Benzinga",
+      "text": "Market news (Benzinga, 2026-09-02): Trump Expands Drug Pricing Deals With 9 Pharma Companies, Bringing Total to 26 \u2014 RFK Jr. Details 'Very, Very Emotional' Conversations With President. President Donald Trump has secured new drug pricing agreements with nine pharmaceutical companies, with an aim to align the prices of drugs in the U.S. with international prices. The companies include Alcon Inc., Astellas Pharma, BeOne Medicines Ltd., BridgeBio, CSL,..."
+    },
+    {
+      "id": "news-SUNPHARMA-3",
+      "company": "SUNPHARMA.NS",
+      "timestamp": "2026-09-01",
+      "kind": "news",
+      "source_tier": 2,
+      "source": "BioPharma Dive",
+      "text": "Market news (BioPharma Dive, 2026-09-01): Mid-cap biotechs join Trump\u2019s latest round of drug pricing deals. Focused on Medicaid, the new pacts now involve more than just large pharmaceutical companies, but still aren\u2019t expected to meaningfully impact drugmaker profits."
+    }
+  ],
+  "prices": [
+    {
+      "company": "RELIANCE.NS",
+      "short_name": "RELIANCE INDUSTRIES LTD",
+      "timestamp": "2026-12-09",
+      "last_close": 1324.9,
+      "return_4w": 0.0004,
+      "excess_return_4w": -0.0363,
+      "volatility": 0.1588,
+      "sector": "Energy"
+    },
+    {
+      "company": "TCS.NS",
+      "short_name": "TATA CONSULTANCY SERV LT",
+      "timestamp": "2026-12-09",
+      "last_close": 2693.0,
+      "return_4w": 0.0879,
+      "excess_return_4w": 0.0512,
+      "volatility": 0.351,
+      "sector": "Technology"
+    },
+    {
+      "company": "HDFCBANK.NS",
+      "short_name": "HDFC BANK LTD",
+      "timestamp": "2026-12-09",
+      "last_close": 866.5,
+      "return_4w": 0.0856,
+      "excess_return_4w": 0.0489,
+      "volatility": 0.245,
+      "sector": "Financial Services"
+    },
+    {
+      "company": "INFY.NS",
+      "short_name": "INFOSYS LIMITED",
+      "timestamp": "2026-12-09",
+      "last_close": 1252.8,
+      "return_4w": 0.0855,
+      "excess_return_4w": 0.0488,
+      "volatility": 0.3133,
+      "sector": "Technology"
+    },
+    {
+      "company": "ICICIBANK.NS",
+      "short_name": "ICICI BANK LTD.",
+      "timestamp": "2026-12-09",
+      "last_close": 1665.3,
+      "return_4w": 0.048,
+      "excess_return_4w": 0.0113,
+      "volatility": 0.3069,
+      "sector": "Financial Services"
+    },
+    {
+      "company": "SBIN.NS",
+      "short_name": "STATE BANK OF INDIA",
+      "timestamp": "2026-12-09",
+      "last_close": 1132.5,
+      "return_4w": 0.0869,
+      "excess_return_4w": 0.0502,
+      "volatility": 0.2562,
+      "sector": "Financial Services"
+    },
+    {
+      "company": "BHARTIARTL.NS",
+      "short_name": "BHARTI AIRTEL LIMITED",
+      "timestamp": "2026-12-09",
+      "last_close": 2030.9,
+      "return_4w": -0.0199,
+      "excess_return_4w": -0.0566,
+      "volatility": 0.2302,
+      "sector": "Communication Services"
+    },
+    {
+      "company": "ITC.NS",
+      "short_name": "ITC LTD",
+      "timestamp": "2026-12-09",
+      "last_close": 300.5,
+      "return_4w": 0.0778,
+      "excess_return_4w": 0.0411,
+      "volatility": 0.2231,
+      "sector": "Consumer Defensive"
+    },
+    {
+      "company": "LT.NS",
+      "short_name": "LARSEN & TOUBRO LTD.",
+      "timestamp": "2026-12-09",
+      "last_close": 4137.5,
+      "return_4w": -0.0114,
+      "excess_return_4w": -0.0481,
+      "volatility": 0.1688,
+      "sector": "Industrials"
+    },
+    {
+      "company": "SUNPHARMA.NS",
+      "short_name": "SUN PHARMACEUTICAL IND L",
+      "timestamp": "2026-12-09",
+      "last_close": 1937.1,
+      "return_4w": 0.0171,
+      "excess_return_4w": -0.0196,
+      "volatility": 0.2329,
+      "sector": "Healthcare"
+    }
+  ]
+}

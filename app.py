@@ -4,7 +4,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
-from citation import CitationVerifier
+from citation import CitationVerifier, make_citation
 from config import CONFIG
 from data_gate import DataGate
 from data_store import FixtureStore
@@ -13,16 +13,17 @@ from evaluation import scoreboard
 from explainer import explain_forecast
 from forecasting import build_forecasts
 from ingestion import normalize_feed_item
+from live_market import fetch_nse_snapshot
 from logging_config import log_event
-from models import Citation, ExcludedItem, FeedAnalysis, FeedItem
+from models import ExcludedItem, FeedAnalysis, FeedItem
 from retrieval import PassageRetriever
 from risk import paper_portfolio
 from trust import CredibilityScorer
 
 app = FastAPI(title="Signal in the Noise")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
-store = FixtureStore("data/fixtures.json", CONFIG.cutoff)
-gate = DataGate(CONFIG.cutoff)
+store = FixtureStore(CONFIG.data_path)
+gate = DataGate(store.cutoff())
 analysis_trace: list[dict] = []
 excluded_items: list[ExcludedItem] = []
 live_items: list[FeedItem] = []
@@ -32,9 +33,26 @@ live_items: list[FeedItem] = []
 def health():
     return {
         "status": "ok",
-        "mode": "synthetic-fixture",
+        "mode": store.data.get("mode", "synthetic-fixture"),
+        "source": store.data.get("source", "synthetic"),
+        "cutoff": store.cutoff(),
         "llm": "deterministic-fallback",
         "disclosure": "Educational, paper trading only. Not investment advice.",
+    }
+
+
+@app.post("/api/market/refresh")
+def refresh_market():
+    global store, gate
+    snapshot = fetch_nse_snapshot(output_path=CONFIG.data_path)
+    store = FixtureStore(CONFIG.data_path)
+    gate = DataGate(store.cutoff())
+    return {
+        "refreshed": True,
+        "cutoff": store.cutoff(),
+        "companies": len(snapshot["prices"]),
+        "documents": len(snapshot["documents"]),
+        "index": snapshot["index"],
     }
 
 
@@ -51,9 +69,12 @@ def overview():
         if item.status in {"unverified", "suspected-fake"}
     )
     return {
-        "generated_for": CONFIG.cutoff,
+        "generated_for": store.cutoff(),
         "horizon_weeks": CONFIG.horizon_weeks,
-        "synthetic": True,
+        "mode": store.data.get("mode", "synthetic-fixture"),
+        "source": store.data.get("source", "synthetic"),
+        "index": store.data.get("index"),
+        "synthetic": store.data.get("mode") != "live-nse-yfinance",
         "forecasts": forecasts,
         "portfolio": portfolio,
         "trust": {
@@ -80,7 +101,7 @@ def add_feed_item(item: FeedItem):
         raise HTTPException(400, "Item is outside the DataGate cutoff")
     affected = [item.company] if item.company in {p["company"] for p in store.prices()} else []
     if not affected:
-        raise HTTPException(404, "Unknown synthetic company")
+        raise HTTPException(404, "Unknown company")
     item = normalize_feed_item(item.model_dump())
     live_items.append(item)
     log_event("feed_item_added", item_id=item.id, company=item.company)
@@ -153,7 +174,7 @@ def excluded():
 def debate(company: str):
     known = {price["company"] for price in store.prices()}
     if company not in known:
-        raise HTTPException(404, "Unknown synthetic company")
+        raise HTTPException(404, "Unknown company")
     return debate_company(company, store)
 
 
@@ -170,7 +191,7 @@ def explain(company: str):
         None,
     )
     if forecast is None:
-        raise HTTPException(404, "Unknown synthetic company")
+        raise HTTPException(404, "Unknown company")
     return explain_forecast(forecast)
 
 
@@ -213,7 +234,7 @@ def research(company: str):
         None,
     )
     if forecast is None:
-        raise HTTPException(404, "Unknown synthetic company")
+        raise HTTPException(404, "Unknown company")
     return {
         "company": company,
         "forecast": forecast,
@@ -224,27 +245,22 @@ def research(company: str):
 
 @app.get("/api/evidence/{company}")
 def evidence(company: str, query: str = ""):
-    retriever = PassageRetriever(store.documents())
-    passages = retriever.search(company, query or "operating revenue cost demand")
+    if query:
+        passages = PassageRetriever(store.documents()).search(company, query)
+    else:
+        passages = [doc for doc in store.documents() if doc["company"] == company][:5]
     verified: list[dict] = []
     for passage in passages:
         text = passage["text"]
-        start = text.find("Synthetic")
-        quote = text[start:] if start >= 0 else text
-        citation = {
-            "doc_id": passage["id"],
-            "char_start": max(0, start),
-            "char_end": max(0, start) + len(quote),
-            "quote": quote,
-        }
-        if CitationVerifier().verify(quote, text, Citation(**citation)):
+        citation = make_citation(passage)
+        if CitationVerifier().verify(citation.quote, text, citation):
             verified.append({
                 "doc_id": passage["id"],
                 "company": passage["company"],
                 "timestamp": passage["timestamp"],
                 "kind": passage["kind"],
                 "text": text,
-                "citation": citation,
+                "citation": citation.model_dump(),
             })
     return verified
 

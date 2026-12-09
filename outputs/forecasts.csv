@@ -1,4 +1,11 @@
-company,probability,direction,horizon_weeks,evidence_status
-Company A17,0.65,up,4,verified
-Company B04,0.4,down,4,verified
-Company C22,0.6000000000000001,up,4,verified
+company,probability,direction,horizon_weeks,resolves_on,evidence_status
+BHARTIARTL.NS,0.5,up,4,2027-01-06,verified
+HDFCBANK.NS,0.65,up,4,2027-01-06,verified
+ICICIBANK.NS,0.55,neutral,4,2027-01-06,verified
+INFY.NS,0.6,up,4,2027-01-06,verified
+ITC.NS,0.6,up,4,2027-01-06,verified
+LT.NS,0.35,down,4,2027-01-06,verified
+RELIANCE.NS,0.45,neutral,4,2027-01-06,verified
+SBIN.NS,0.6,up,4,2027-01-06,verified
+SUNPHARMA.NS,0.4,down,4,2027-01-06,verified
+TCS.NS,0.65,up,4,2027-01-06,verified

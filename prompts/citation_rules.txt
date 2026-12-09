@@ -1,0 +1,3 @@
+Every claim MUST include exact {doc_id, char_start, char_end, quote} from the supplied passages.
+Every number in your prose MUST match a number in the cited passage.
+If evidence is thin or missing, say "Insufficient evidence" rather than guessing.

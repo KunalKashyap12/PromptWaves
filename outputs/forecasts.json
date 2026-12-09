@@ -1,54 +1,392 @@
 [
   {
-    "company": "Company A17",
+    "company": "BHARTIARTL.NS",
+    "probability": 0.5,
+    "direction": "up",
+    "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
+    "thesis": "Evidence is mixed; the forecast remains anchored near the 50% base rate.",
+    "citations": [
+      {
+        "doc_id": "nse-BHARTIARTL-001",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "NSE market snapshot for BHARTI AIRTEL LIMITED (BHARTIARTL.NS) as of 2026-12-09: last close INR 2030.90, 4-week return -1.99% (lagged NIFTY 50 by -5.66%), annualized 20-day volatility 23.0%. Trailing P/E is 40.40. 52-week range is INR 1726.3"
+      },
+      {
+        "doc_id": "news-BHARTIARTL-1",
+        "char_start": 0,
+        "char_end": 220,
+        "quote": "Market news (Barrons.com, 2026-12-03): The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.. Indian stocks are being buoyed a drop in domestic interest rates and a rapidly growing consumer economy."
+      },
+      {
+        "doc_id": "news-BHARTIARTL-2",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (GuruFocus.com, 2026-11-11): Bharti Airtel Ltd (BOM:532454) (Q2 2027) Earnings Call Highlights: Strong Cash Flow, Record .... Bharti Airtel Ltd (BOM:532454) posted 4% sequential revenue growth to ~INR60,900 crores with EBITDAaL "
+      },
+      {
+        "doc_id": "news-BHARTIARTL-3",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Simply Wall St., 2026-10-28): Bharti Airtel Stock And 2 Indian Telecom Shares Riding The Jio IPO Shift. Jio Platforms\u2019 blockbuster Mumbai listing, a $3.2b float that jumped 21% on day one and briefly made it India\u2019s second-larg"
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
+      }
+    ],
+    "evidence_status": "verified"
+  },
+  {
+    "company": "HDFCBANK.NS",
     "probability": 0.65,
     "direction": "up",
     "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
     "thesis": "Verified evidence is constructive, with limited downside detail.",
     "citations": [
       {
-        "doc_id": "doc-A17-001",
+        "doc_id": "nse-HDFCBANK-001",
         "char_start": 0,
-        "char_end": 85,
-        "quote": "Synthetic filing: operating revenue rose 8 percent and cash reserves remained stable."
+        "char_end": 240,
+        "quote": "NSE market snapshot for HDFC BANK LTD (HDFCBANK.NS) as of 2026-12-09: last close INR 866.50, 4-week return +8.56% (outperformed NIFTY 50 by +4.89%), annualized 20-day volatility 24.5%. Trailing P/E is 18.90. 52-week range is INR 669.20 to 1"
       },
       {
-        "doc_id": "doc-A17-002",
+        "doc_id": "news-HDFCBANK-1",
         "char_start": 0,
-        "char_end": 63,
-        "quote": "Synthetic report: confirmed demand improved across the quarter."
+        "char_end": 240,
+        "quote": "Market news (Insider Monkey, 2026-12-07): HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India\u2019s Banking Giant Regain Investor Confidence?. Sustainable Growth Advisers (SGA), an investment management company, released i"
+      },
+      {
+        "doc_id": "news-HDFCBANK-2",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (TIKR, 2026-12-06): 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who\u2019s Right?. Key TakeawaysNine big funds bought HDFC Bank and five sold in the third quarter, according to their 13Fs for the quarter ended Sept. 30, "
+      },
+      {
+        "doc_id": "news-HDFCBANK-3",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Simply Wall St., 2026-12-04): 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates. Inflation in India is no longer just a headline; it is now baked into everyday prices, and the RBI\u2019s latest projections suggest"
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
       }
     ],
     "evidence_status": "verified"
   },
   {
-    "company": "Company B04",
+    "company": "ICICIBANK.NS",
+    "probability": 0.55,
+    "direction": "neutral",
+    "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
+    "thesis": "Evidence is mixed; the forecast remains anchored near the 50% base rate.",
+    "citations": [
+      {
+        "doc_id": "nse-ICICIBANK-001",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "NSE market snapshot for ICICI BANK LTD. (ICICIBANK.NS) as of 2026-12-09: last close INR 1665.30, 4-week return +4.80% (outperformed NIFTY 50 by +1.13%), annualized 20-day volatility 30.7%. Trailing P/E is 20.27. 52-week range is INR 1187.60"
+      },
+      {
+        "doc_id": "news-ICICIBANK-1",
+        "char_start": 0,
+        "char_end": 235,
+        "quote": "Market news (MT Newswires, 2026-12-08): Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading. Asian equities traded in the US as American depositary receipts were edging lower Tuesday morning, d"
+      },
+      {
+        "doc_id": "news-ICICIBANK-2",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Zacks, 2026-12-08): The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services. ICICI Bank, Parker-Hannifin and Quanta Services are in focus as global markets brace for key central bank rate decisions, AI "
+      },
+      {
+        "doc_id": "news-ICICIBANK-3",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (TIKR, 2026-12-06): 9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who\u2019s Right?. Key TakeawaysNine big funds bought HDFC Bank and five sold in the third quarter, according to their 13Fs for the quarter ended Sept. 30, "
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
+      }
+    ],
+    "evidence_status": "verified"
+  },
+  {
+    "company": "INFY.NS",
+    "probability": 0.6,
+    "direction": "up",
+    "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
+    "thesis": "Verified evidence is constructive, with limited downside detail.",
+    "citations": [
+      {
+        "doc_id": "nse-INFY-001",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "NSE market snapshot for INFOSYS LIMITED (INFY.NS) as of 2026-12-09: last close INR 1252.80, 4-week return +8.55% (outperformed NIFTY 50 by +4.88%), annualized 20-day volatility 31.3%. Trailing P/E is 16.59. 52-week range is INR 980.40 to 17"
+      },
+      {
+        "doc_id": "news-INFY-1",
+        "char_start": 0,
+        "char_end": 235,
+        "quote": "Market news (MT Newswires, 2026-12-08): Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading. Asian equities traded in the US as American depositary receipts were edging lower Tuesday morning, d"
+      },
+      {
+        "doc_id": "news-INFY-2",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (InvestorsHub, 2026-12-08): Infosys and TITAN Group Sign Long-Term AI and Digital Transformation Agreement. Infosys (NYSE:INFY) and TITAN Group (EU:TITC) announced a long-term collaboration on December 8, 2026, to support the di"
+      },
+      {
+        "doc_id": "news-INFY-3",
+        "char_start": 0,
+        "char_end": 231,
+        "quote": "Market news (MT Newswires, 2026-12-07): Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading. Asian equities traded in the US as American depositary receipts opened the week lower Monday morning"
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
+      }
+    ],
+    "evidence_status": "verified"
+  },
+  {
+    "company": "ITC.NS",
+    "probability": 0.6,
+    "direction": "up",
+    "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
+    "thesis": "Verified evidence is constructive, with limited downside detail.",
+    "citations": [
+      {
+        "doc_id": "nse-ITC-001",
+        "char_start": 0,
+        "char_end": 235,
+        "quote": "NSE market snapshot for ITC LTD (ITC.NS) as of 2026-12-09: last close INR 300.50, 4-week return +7.78% (outperformed NIFTY 50 by +4.11%), annualized 20-day volatility 22.3%. Trailing P/E is 20.11. 52-week range is INR 252.80 to 409.50."
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
+      }
+    ],
+    "evidence_status": "verified"
+  },
+  {
+    "company": "LT.NS",
+    "probability": 0.35,
+    "direction": "down",
+    "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
+    "thesis": "Evidence is mixed; the forecast remains anchored near the 50% base rate.",
+    "citations": [
+      {
+        "doc_id": "nse-LT-001",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "NSE market snapshot for LARSEN & TOUBRO LTD. (LT.NS) as of 2026-12-09: last close INR 4137.50, 4-week return -1.14% (lagged NIFTY 50 by -4.81%), annualized 20-day volatility 16.9%. Trailing P/E is 31.80. 52-week range is INR 3288.10 to 4440"
+      },
+      {
+        "doc_id": "news-LT-1",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Reuters, 2026-12-04): India raises policy rate by a surprise 50 bps as inflation risks grow. BENGALURU, Dec 4 (Reuters) - The Indian central bank raised its benchmark repo rate by an unexpectedly large 50 basis points to 6%, as"
+      },
+      {
+        "doc_id": "news-LT-2",
+        "char_start": 0,
+        "char_end": 232,
+        "quote": "Market news (World Construction Network, 2026-11-11): L&T secures order for Noida Metro Aqua Line extension project. The order covers two elevated sections and ten stations, linking Botanical Garden and Noida Sector-142 with Boraki."
+      },
+      {
+        "doc_id": "news-LT-3",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (GuruFocus.com, 2026-11-01): Larsen & Toubro Ltd (LTOUF) (Q2 2027) Earnings Call Highlights: Record INR1. .... Larsen & Toubro Ltd (LTOUF) posted record order inflows and strong 16% revenue growth in Q2 FY 2027, while group EBIT"
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
+      }
+    ],
+    "evidence_status": "verified"
+  },
+  {
+    "company": "RELIANCE.NS",
+    "probability": 0.45,
+    "direction": "neutral",
+    "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
+    "thesis": "Evidence is mixed; the forecast remains anchored near the 50% base rate.",
+    "citations": [
+      {
+        "doc_id": "nse-RELIANCE-001",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "NSE market snapshot for RELIANCE INDUSTRIES LTD (RELIANCE.NS) as of 2026-12-09: last close INR 1324.90, 4-week return +0.04% (lagged NIFTY 50 by -3.63%), annualized 20-day volatility 15.9%. Trailing P/E is 22.03. 52-week range is INR 1152.2"
+      },
+      {
+        "doc_id": "news-RELIANCE-1",
+        "char_start": 0,
+        "char_end": 185,
+        "quote": "Market news (Investment Monitor, 2026-12-04): Accenture and India\u2019s Jio to set up $480m enterprise autonomy venture. Each partner has committed an initial capital contribution of $240m."
+      },
+      {
+        "doc_id": "news-RELIANCE-2",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (TechCrunch, 2026-12-02): Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture. The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base"
+      },
+      {
+        "doc_id": "news-RELIANCE-3",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Simply Wall St., 2026-11-19): Reliance Industries (NSEI:RELIANCE) Stock Sees Modest Fair Value Cut As Growth Assumptions Ease. The fair value estimate for Reliance Industries has been adjusted to \u20b91,610 from \u20b91,674.60, signalli"
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
+      }
+    ],
+    "evidence_status": "verified"
+  },
+  {
+    "company": "SBIN.NS",
+    "probability": 0.6,
+    "direction": "up",
+    "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
+    "thesis": "Verified evidence is constructive, with limited downside detail.",
+    "citations": [
+      {
+        "doc_id": "nse-SBIN-001",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "NSE market snapshot for STATE BANK OF INDIA (SBIN.NS) as of 2026-12-09: last close INR 1132.50, 4-week return +8.69% (outperformed NIFTY 50 by +5.02%), annualized 20-day volatility 25.6%. Trailing P/E is 11.63. 52-week range is INR 933.90 t"
+      },
+      {
+        "doc_id": "news-SBIN-1",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Simply Wall St., 2026-12-04): 3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates. Inflation in India is no longer just a headline; it is now baked into everyday prices, and the RBI\u2019s latest projections suggest"
+      },
+      {
+        "doc_id": "news-SBIN-2",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Oilprice.com, 2026-12-01): India\u2019s Central Bank Rolls Back Special Dollar Support for Oil Refiners. India\u2019s central bank has reportedly asked state-owned oil refiners to source half of their dollar requirements from the foreign"
+      },
+      {
+        "doc_id": "news-SBIN-3",
+        "char_start": 0,
+        "char_end": 204,
+        "quote": "Market news (The Wall Street Journal, 2026-11-27): European Stock Indexes Rise as Tech Rally Extends. Tech and defense stocks lifted European indexes higher at the end of a volatile week for the AI trade."
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
+      }
+    ],
+    "evidence_status": "verified"
+  },
+  {
+    "company": "SUNPHARMA.NS",
     "probability": 0.4,
     "direction": "down",
     "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
     "thesis": "Verified evidence is cautious, with material downside detail.",
     "citations": [
       {
-        "doc_id": "doc-B04-001",
+        "doc_id": "nse-SUNPHARMA-001",
         "char_start": 0,
-        "char_end": 76,
-        "quote": "Synthetic filing: input costs rose 12 percent and operating margin declined."
+        "char_end": 240,
+        "quote": "NSE market snapshot for SUN PHARMACEUTICAL IND L (SUNPHARMA.NS) as of 2026-12-09: last close INR 1937.10, 4-week return +1.71% (lagged NIFTY 50 by -1.96%), annualized 20-day volatility 23.3%. Trailing P/E is 42.28. 52-week range is INR 1583"
+      },
+      {
+        "doc_id": "news-SUNPHARMA-1",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Stocktwits, 2026-10-19): FDA Decision Watch: What Investors Need To Know About Four Upcoming Drug Rulings. Investors are set to turn their focus on FDA decisions on experimental treatments for hepatitis B, RRP, sickle cell dise"
+      },
+      {
+        "doc_id": "news-SUNPHARMA-2",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Benzinga, 2026-09-02): Trump Expands Drug Pricing Deals With 9 Pharma Companies, Bringing Total to 26 \u2014 RFK Jr. Details 'Very, Very Emotional' Conversations With President. President Donald Trump has secured new drug pricing ag"
+      },
+      {
+        "doc_id": "news-SUNPHARMA-3",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (BioPharma Dive, 2026-09-01): Mid-cap biotechs join Trump\u2019s latest round of drug pricing deals. Focused on Medicaid, the new pacts now involve more than just large pharmaceutical companies, but still aren\u2019t expected to meaningfu"
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
       }
     ],
     "evidence_status": "verified"
   },
   {
-    "company": "Company C22",
-    "probability": 0.6000000000000001,
+    "company": "TCS.NS",
+    "probability": 0.65,
     "direction": "up",
     "horizon_weeks": 4,
+    "resolves_on": "2027-01-06",
     "thesis": "Verified evidence is constructive, with limited downside detail.",
     "citations": [
       {
-        "doc_id": "doc-C22-001",
+        "doc_id": "nse-TCS-001",
         "char_start": 0,
-        "char_end": 81,
-        "quote": "Synthetic filing: management reported a stable order book and unchanged guidance."
+        "char_end": 240,
+        "quote": "NSE market snapshot for TATA CONSULTANCY SERV LT (TCS.NS) as of 2026-12-09: last close INR 2693.00, 4-week return +8.79% (outperformed NIFTY 50 by +5.12%), annualized 20-day volatility 35.1%. Trailing P/E is 18.86. 52-week range is INR 1976"
+      },
+      {
+        "doc_id": "news-TCS-1",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Simply Wall St., 2026-11-24): Can Best Buy (BBY) Stay Reasonable On Future Cash Flow?. Best Buy has climbed strongly over the past few years. With the stock recently at US$97, the live question for investors is whether that pri"
+      },
+      {
+        "doc_id": "news-TCS-2",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (IntelliNews, 2026-11-23): CORPWATCH: India's IT giants turn captive tech centres into billion-dollar deals. IntelliNews summary: \u2022 TCS closed its takeover of Best Buy's Indian capability centre on October 15. \u2022 Wipro paid $375m"
+      },
+      {
+        "doc_id": "news-TCS-3",
+        "char_start": 0,
+        "char_end": 240,
+        "quote": "Market news (Offshore Technology, 2026-10-20): From pilot to fleet: Automa 2026 on scaling digital offshore. Automa 2026 in Amsterdam brought operators, EPC companies and technology providers together to discuss autonomy, remote sensing and"
+      },
+      {
+        "doc_id": "live-shock-real-1",
+        "char_start": 0,
+        "char_end": 75,
+        "quote": "RBI rate hike. Confirmed RBI announcement: policy repo rate hike of 25 bps."
       }
     ],
     "evidence_status": "verified"
